@@ -1,0 +1,14 @@
+data:
+  kaggle_dataset: "mlg-ulb/creditcardfraud"
+  file_name: "creditcard.csv"
+  raw_dir: "data/raw"
+  target_column: "Class"
+  test_size: 0.2
+  random_state: 42
+
+model:
+  n_estimators: 200
+  max_depth: 5
+  learning_rate: 0.1
+  save_path: "models/fraud_xgboost_pipeline.joblib"
+  sample_data_path: "models/sample_test_data.csv"

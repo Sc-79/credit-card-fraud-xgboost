@@ -1,0 +1,12 @@
+kagglehub
+pandas
+numpy
+scikit-learn
+xgboost
+imbalanced-learn
+joblib
+pyyaml
+fastapi
+uvicorn
+streamlit
+pytest
